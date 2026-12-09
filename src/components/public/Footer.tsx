@@ -17,8 +17,8 @@ const NAV_LINKS = [
 ]
 
 const VERTICAL_LINKS = [
-  { label: 'Retail (Ground & 1st Floor)', href: '#offerings' },
-  { label: 'Entertainment & Gaming (2nd–3rd Floor)', href: '#offerings' },
+  { label: 'Retail Shops (Ground – 2nd Floor)', href: '#offerings' },
+  { label: 'Entertainment Floor (3rd Floor)', href: '#offerings' },
   { label: 'Modern Offices (4th Floor)', href: '#offerings' },
   { label: 'Studio Apartments (5th–9th Floor)', href: '#offerings' },
 ]
@@ -62,13 +62,13 @@ export function Footer() {
             </div>
 
             <p className="text-white/60 text-xs sm:text-sm leading-relaxed">
-              Spread across one acre along Meerut Road in Raj Nagar Extension, ROCK ONE SQUARE brings together
+              Spread across ~2 Lakh Sq. Ft. in Raj Nagar Extension, ROCK ONE SQUARE brings together
               premium retail, Ghaziabad&apos;s premier entertainment hub, modern corporate offices, and executive studio apartments.
             </p>
 
             <div className="inline-flex items-center gap-2 p-2.5 rounded-lg bg-[#c9a84c]/10 border border-[#c9a84c]/20 text-xs text-[#e4c870]">
               <ShieldCheck className="w-4 h-4 text-[#c9a84c] flex-shrink-0" />
-              <span>Official Milestone: 7 Floors Complete &bull; Possession Soon</span>
+              <span>10-Floor Mixed-Use Campus &bull; Possession Soon</span>
             </div>
           </div>
 
@@ -127,7 +127,7 @@ export function Footer() {
 
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#c9a84c] flex-shrink-0 mt-0.5" />
-                <span>Meerut Road, Raj Nagar Extension, Ghaziabad, UP &ndash; 201003</span>
+                <span>Raj Nagar Extension, Ghaziabad, UP &ndash; 201003</span>
               </div>
 
               <a

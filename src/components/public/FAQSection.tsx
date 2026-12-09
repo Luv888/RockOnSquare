@@ -16,7 +16,7 @@ const DEFAULT_FAQS: FAQ[] = [
   {
     id: '1',
     question: 'Where is Rock One Square located?',
-    answer: 'Rock One Square is located in Raj Nagar Extension, Ghaziabad, Uttar Pradesh — a rapidly growing commercial corridor with direct frontage on Meerut Road and strong connectivity to the Delhi-NCR region.',
+    answer: 'Rock One Square is located in Raj Nagar Extension, Ghaziabad, Uttar Pradesh — a rapidly growing commercial corridor with a 250 Feet Road Frontage and strong connectivity to the Delhi-NCR region.',
   },
   {
     id: '2',
@@ -46,7 +46,7 @@ const DEFAULT_FAQS: FAQ[] = [
   {
     id: '7',
     question: 'What is the current construction status?',
-    answer: 'Rock One Square has officially achieved a major structural milestone with 7 FLOORS COMPLETE. RCC superstructure casting is executed up to the 7th floor level. Work is progressing steadily toward the upper suites, with possession scheduled soon. Prospective buyers and tenants are welcome to schedule guided on-site inspections.',
+    answer: 'Construction at Rock One Square is actively progressing across the 10-floor (Ground + 9) mixed-use development, with possession scheduled soon. Prospective buyers and tenants are welcome to schedule guided on-site inspections.',
   },
   {
     id: '8',

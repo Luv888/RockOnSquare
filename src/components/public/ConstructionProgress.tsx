@@ -4,101 +4,24 @@ import React, { useState } from 'react'
 import Image from 'next/image'
 import {
   Building2,
-  CheckCircle2,
-  Clock,
-  Sparkles,
   Eye,
   X,
   ShieldCheck,
   Calendar,
-  Layers,
   ArrowRight,
 } from 'lucide-react'
-
-interface Milestone {
-  id: string
-  stage: string
-  title: string
-  status: 'COMPLETED' | 'IN_PROGRESS' | 'UPCOMING'
-  dateLabel: string
-  description: string
-  floorsIndicator: string
-}
-
-const MILESTONES: Milestone[] = [
-  {
-    id: 'm-1',
-    stage: 'PHASE 1',
-    title: 'Site Acquisition & Heavy Raft Foundation',
-    status: 'COMPLETED',
-    dateLabel: 'Completed',
-    description:
-      'Execution of deep soil piling, multi-tier basement excavation, and heavy RCC raft foundation engineering to support high-load commercial and entertainment spans.',
-    floorsIndicator: 'Basements & Foundation',
-  },
-  {
-    id: 'm-2',
-    stage: 'PHASE 2',
-    title: 'Double-Height Retail & Atrium Framing',
-    status: 'COMPLETED',
-    dateLabel: 'Completed',
-    description:
-      'Ground Floor 30m frontage retail structure and 1st Floor anchor galleria cast. Central atrium spatial voids framed.',
-    floorsIndicator: 'Ground & 1st Floor',
-  },
-  {
-    id: 'm-3',
-    stage: 'PHASE 3',
-    title: 'Entertainment Hub & Corporate Offices',
-    status: 'COMPLETED',
-    dateLabel: 'Completed',
-    description:
-      '2nd & 3rd level high-load entertainment floors cast (Family Entertainment & Gaming Zone layout), followed by 4th Floor modern office suites slab.',
-    floorsIndicator: '2nd, 3rd & 4th Floors',
-  },
-  {
-    id: 'm-4',
-    stage: 'CURRENT MILESTONE',
-    title: '7 FLOORS COMPLETE — Structure Milestone',
-    status: 'COMPLETED',
-    dateLabel: 'Officially Executed',
-    description:
-      'Major structural milestone reached: 7 full floors completely cast and structurally cured. RCC superstructure established through the first residential studio apartment tiers.',
-    floorsIndicator: '5th, 6th & 7th Floors Complete',
-  },
-  {
-    id: 'm-5',
-    stage: 'PHASE 5',
-    title: 'External Facade & Interior Finishes',
-    status: 'IN_PROGRESS',
-    dateLabel: 'Active Work',
-    description:
-      'External Facade, MEP services, interior lobby finishes, and handover to commercial occupants.',
-    floorsIndicator: 'Upper Floors & Commercial Zones',
-  },
-  {
-    id: 'm-6',
-    stage: 'FINAL PHASE',
-    title: 'Architectural Glazing, MEP & Possession',
-    status: 'UPCOMING',
-    dateLabel: 'Possession Soon',
-    description:
-      'Curtain wall double glazing, MEP commissioning, interior lobby finishes, and handover to commercial occupants and residents.',
-    floorsIndicator: 'Handover & Possession',
-  },
-]
 
 const GALLERY_IMAGES = [
   {
     url: '/images/building-front.jpg',
     title: 'Front Elevation Dusk Render',
-    caption: 'Direct 30-metre Meerut Road frontage with double-height retail and multi-level illuminated facade.',
+    caption: 'Direct 250 Feet Road Frontage with double-height retail and multi-level illuminated facade.',
     badge: 'Perspective 1 • Front Elevation',
   },
   {
     url: '/images/building-aerial.jpg',
     title: 'Masterplan Aerial View',
-    caption: 'Comprehensive aerial visualization of the 1-acre footprint, vertical zoning, and surrounding NCR corridor.',
+    caption: 'Comprehensive aerial visualization of the ~2 Lakh Sq. Ft. footprint, vertical zoning, and surrounding NCR corridor.',
     badge: 'Perspective 2 • Masterplan Aerial',
   },
 ]
@@ -135,11 +58,11 @@ export function ConstructionProgress({ updates }: ConstructionProgressProps = {}
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white leading-tight">
             The Vision Is Taking Shape.{' '}
             <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-[#c9a84c] via-[#e4c870] to-[#c9a84c]">
-              7 FLOORS COMPLETE.
+              POSSESSION SOON.
             </span>
           </h2>
           <p className="mt-4 text-white/70 text-sm sm:text-base leading-relaxed">
-            The vision of ROCK ONE SQUARE is steadily becoming reality, with construction progressing ahead of schedule. Every completed floor brings this landmark destination closer to welcoming a new generation of businesses, experiences and modern urban lifestyles.
+            The vision of ROCK ONE SQUARE is steadily becoming reality, with construction progressing ahead of schedule across all 10 floors. Every stage brings this landmark destination closer to welcoming a new generation of businesses, experiences and modern urban lifestyles.
           </p>
         </div>
 
@@ -155,29 +78,24 @@ export function ConstructionProgress({ updates }: ConstructionProgressProps = {}
                 </span>
               </div>
               <h3 className="font-serif text-2xl sm:text-3xl text-white font-light mb-3">
-                7 of 11 Floors Structurally Executed
+                Active Construction Across 10 Floors
               </h3>
               <p className="text-white/60 text-xs sm:text-sm leading-relaxed mb-6">
-                RCC framing and concrete slabs through the 7th floor are fully complete. Construction is progressing
-                steadily toward the upper executive suites and final architectural finishes.
+                RCC structural work is actively progressing across the 10-floor (Ground + 9) mixed-use development—spanning retail, entertainment, modern offices, and studio apartments.
               </p>
 
               {/* Progress Bar */}
               <div>
-                <div className="flex justify-between text-xs font-mono mb-2">
-                  <span className="text-white/80">Structure Completion (7 / 11 Floors)</span>
-                  <span className="text-[#e4c870] font-bold">64% Executed</span>
-                </div>
                 <div className="w-full h-3 rounded-full bg-white/10 overflow-hidden p-0.5 border border-[#c9a84c]/20">
                   <div
                     className="h-full rounded-full bg-gradient-to-r from-[#c9a84c] to-[#e4c870] transition-all duration-1000 shadow-lg shadow-[#c9a84c]/50"
-                    style={{ width: '64%' }}
+                    style={{ width: '100%' }}
                   />
                 </div>
-                <div className="flex justify-between text-[11px] text-white/40 mt-2 font-mono">
+                <div className="flex flex-wrap justify-between gap-2 text-[11px] text-white/60 mt-2.5 font-mono">
                   <span>Ground Floor Plaza</span>
-                  <span className="text-[#c9a84c]">7F Milestone Level</span>
-                  <span>10F Executive Level</span>
+                  <span className="text-[#c9a84c]">3F–4F Entertainment &amp; Offices</span>
+                  <span>9F Studio Apartments</span>
                 </div>
               </div>
             </div>
@@ -210,74 +128,6 @@ export function ConstructionProgress({ updates }: ConstructionProgressProps = {}
                 <ArrowRight className="w-4 h-4" />
               </button>
             </div>
-          </div>
-        </div>
-
-        {/* Milestone Timeline Grid */}
-        <div className="mb-20">
-          <div className="flex items-center justify-between pb-3 mb-8 border-b border-white/10">
-            <h3 className="text-xs font-mono uppercase tracking-widest text-[#c9a84c]">
-              Development Timeline & Milestone Roadmap
-            </h3>
-            <span className="text-xs font-mono text-white/40">Chronological Phasing</span>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {MILESTONES.map((m) => {
-              const isDone = m.status === 'COMPLETED'
-              const isCurrent = m.stage.includes('CURRENT')
-              return (
-                <div
-                  key={m.id}
-                  className={`p-6 rounded-xl border transition-all duration-300 flex flex-col justify-between relative overflow-hidden ${
-                    isCurrent
-                      ? 'bg-gradient-to-b from-[#131d33] to-[#080d18] border-[#c9a84c] shadow-lg shadow-[#c9a84c]/20'
-                      : isDone
-                      ? 'bg-[#0a0f1e]/80 border-white/10 hover:border-white/20'
-                      : 'bg-white/[0.02] border-white/5 opacity-75'
-                  }`}
-                >
-                  {isCurrent && (
-                    <div className="absolute top-0 right-0 px-3 py-1 bg-gradient-to-r from-[#c9a84c] to-[#e4c870] text-[#060a14] text-[10px] font-mono font-bold tracking-wider uppercase rounded-bl-lg">
-                      CURRENT STATUS
-                    </div>
-                  )}
-
-                  <div>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="text-[10px] font-mono font-bold tracking-wider uppercase text-[#c9a84c]">
-                        {m.stage}
-                      </span>
-                      <div className="flex items-center gap-1.5 text-[11px] font-mono">
-                        {isDone ? (
-                          <span className="flex items-center gap-1 text-emerald-400">
-                            <CheckCircle2 className="w-3.5 h-3.5" />
-                            {m.dateLabel}
-                          </span>
-                        ) : (
-                          <span className="flex items-center gap-1 text-[#e4c870]">
-                            <Clock className="w-3.5 h-3.5" />
-                            {m.dateLabel}
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    <h4 className="text-white font-medium text-base mb-2 leading-snug">
-                      {m.title}
-                    </h4>
-                    <p className="text-white/60 text-xs leading-relaxed mb-4">
-                      {m.description}
-                    </p>
-                  </div>
-
-                  <div className="pt-3 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-white/40">
-                    <span>Scope:</span>
-                    <span className="text-[#e4c870]">{m.floorsIndicator}</span>
-                  </div>
-                </div>
-              )
-            })}
           </div>
         </div>
 
@@ -339,9 +189,9 @@ export function ConstructionProgress({ updates }: ConstructionProgressProps = {}
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <div>
-                <h4 className="text-sm font-medium text-white">Official Construction Milestone: 7 Floors Complete</h4>
+                <h4 className="text-sm font-medium text-white">Active On-Site Construction</h4>
                 <p className="text-xs text-white/50 mt-0.5">
-                  Superstructure execution is fully verified on site in Raj Nagar Extension. High-resolution photographic site updates will be released following current scheduled audit.
+                  Superstructure execution is actively progressing on site in Raj Nagar Extension. High-resolution photographic site updates will be released following current scheduled audit.
                 </p>
               </div>
             </div>

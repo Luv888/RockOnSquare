@@ -17,59 +17,59 @@ interface ConnectivityPoint {
 
 const CONNECTIVITY_PILLARS: ConnectivityPoint[] = [
   {
-    id: 'meerut-road',
-    name: 'Direct Access to Meerut Road',
-    category: 'Arterial Corridor',
-    icon: Car,
-    travelTime: 'Direct Ingress / Egress',
-    distance: '30m Arterial Road Frontage',
+    id: 'connaught-place',
+    name: 'Close to Connaught Place (CP), Delhi',
+    category: 'Central Delhi Corridor',
+    icon: Landmark,
+    travelTime: '20–25 Mins',
+    distance: 'Via Hindon Elevated Road',
     description:
-      'Convenient connectivity to an important regional road corridor.',
-    highlight: 'Direct access to an important regional road corridor',
+      'Seamless, signal-free access to Central Delhi via the Hindon Elevated Road corridor.',
+    highlight: 'Signal-free connectivity to Central Delhi',
+  },
+  {
+    id: 'rrts-gurugram',
+    name: '1 Hour to Gurugram via Namo Bharat RRTS',
+    category: 'High-Speed Regional Rail',
+    icon: Train,
+    travelTime: '~60 Mins',
+    distance: 'Guldhar / Duhai Station (5–7 Mins)',
+    description:
+      'High-speed regional rail connectivity linking Raj Nagar Extension across Delhi-NCR toward Gurugram.',
+    highlight: 'High-speed NCR transit toward Gurugram',
+  },
+  {
+    id: 'hindon-airport',
+    name: 'Near Hindon Airport',
+    category: 'Regional Aviation',
+    icon: Plane,
+    travelTime: '15–20 Mins',
+    distance: '~9–13 km',
+    description:
+      'Quick, convenient access to regional domestic flights right from Ghaziabad.',
+    highlight: 'Convenient domestic flight access from Ghaziabad',
+  },
+  {
+    id: 'cricket-stadium-aerocity',
+    name: 'Near Upcoming Cricket Stadium & Aerocity Connectivity',
+    category: 'Sports & NCR Hub',
+    icon: Trophy,
+    travelTime: '5–7 Mins to Stadium',
+    distance: 'Direct NCR Aerocity Route',
+    description:
+      'Immediate proximity to the upcoming International Cricket Stadium with smooth arterial connectivity toward Aerocity.',
+    highlight: 'Proximity to International Cricket Stadium & Aerocity route',
   },
   {
     id: 'dme',
-    name: 'Close to the Delhi–Meerut Expressway',
+    name: 'Close to the Delhi-Meerut Expressway',
     category: 'Expressway Network',
     icon: Compass,
     travelTime: '8–10 Mins',
     distance: '~4.5 km',
     description:
-      'Access to a key road network connecting Delhi and western Uttar Pradesh.',
-    highlight: 'Key road network connecting Delhi & western UP',
-  },
-  {
-    id: 'cricket-stadium',
-    name: 'Near the Upcoming Cricket Stadium',
-    category: 'Sports & Entertainment',
-    icon: Trophy,
-    travelTime: '5–7 Mins',
-    distance: 'Immediate Vicinity',
-    description:
-      'Proximity to a major sports and entertainment destination.',
-    highlight: 'Proximity to major sports & entertainment destination',
-  },
-  {
-    id: 'aerocity',
-    name: 'Connectivity to Aerocity',
-    category: 'Emerging Hub',
-    icon: Plane,
-    travelTime: 'Direct Route Access',
-    distance: 'NCR Connectivity Plan',
-    description:
-      "Access to the emerging destination referenced in the project's connectivity plan.",
-    highlight: 'Access to emerging NCR destination hub',
-  },
-  {
-    id: 'rrts',
-    name: 'Connected Through Namo Bharat RRTS',
-    category: 'High-Speed Regional Rail',
-    icon: Train,
-    travelTime: '5–7 Mins',
-    distance: 'Guldhar / Duhai Station',
-    description:
-      'Regional connectivity linking key destinations across the Delhi–Ghaziabad–Meerut corridor.',
-    highlight: 'Delhi–Ghaziabad–Meerut high-speed transit corridor',
+      'Fast expressway access connecting you effortlessly to Delhi, Noida, and Meerut.',
+    highlight: 'Effortless expressway access to Delhi, Noida & Meerut',
   },
 ]
 
@@ -78,8 +78,7 @@ export function LocationSection() {
   const current = CONNECTIVITY_PILLARS[activePillar]
   const CurrentIcon = current.icon
 
-  const mapsUrl =
-    process.env.NEXT_PUBLIC_GOOGLE_MAPS_URL || SITE_CONFIG.location.mapsUrl
+  const mapsUrl = SITE_CONFIG.location.mapsUrl
 
   return (
     <section id="location" className="relative py-24 sm:py-32 bg-[#080d18] text-white overflow-hidden">
@@ -201,7 +200,7 @@ export function LocationSection() {
                       <span className="font-semibold text-[#e4c870] tracking-wide">ROCK ONE SQUARE</span>
                     </p>
                     <p className="text-[11px] text-white/80 mt-1 leading-snug">
-                      Meerut Road, Raj Nagar Extension, Ghaziabad &bull; 30m Arterial Road Frontage
+                      Raj Nagar Extension, Ghaziabad &bull; 250 Feet Road Frontage
                     </p>
                   </div>
                 </div>
@@ -210,7 +209,7 @@ export function LocationSection() {
                 <div className="absolute bottom-4 inset-x-4 z-10 flex items-center justify-between">
                   <div className="text-[11px] font-mono text-white/70">
                     <span>GPS: </span>
-                    <span className="text-[#e4c870]">Direct Meerut Road Access</span>
+                    <span className="text-[#e4c870]">250 Feet Road Frontage</span>
                   </div>
                   <a
                     href={mapsUrl}
@@ -230,7 +229,7 @@ export function LocationSection() {
               <div>
                 <p className="text-xs font-medium text-white">Project Site Address</p>
                 <p className="text-white/60 text-xs mt-0.5">
-                  Meerut Road, Raj Nagar Extension, Ghaziabad, UP &ndash; 201003
+                  Raj Nagar Extension, Ghaziabad, UP &ndash; 201003
                 </p>
               </div>
 

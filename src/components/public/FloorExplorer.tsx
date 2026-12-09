@@ -5,15 +5,10 @@ import Image from 'next/image'
 import {
   ChevronUp,
   ChevronDown,
-  Check,
   Building2,
-  Sparkles,
   X,
   Phone,
   ArrowRight,
-  Layers,
-  ShieldCheck,
-  Compass,
 } from 'lucide-react'
 import { buildEnquiryWhatsAppUrl } from '@/lib/notifications/whatsapp'
 import { SITE_CONFIG } from '@/lib/config/site'
@@ -39,35 +34,11 @@ export interface FloorInfo {
 
 export const FLOOR_DIRECTORY: FloorInfo[] = [
   {
-    floorNumber: 10,
-    label: 'Tenth Floor',
-    shortLabel: '10F',
-    offeringType: 'OFFICE',
-    categoryName: 'Executive Suites & Management',
-    accentColor: '#c9a84c',
-    bgTint: 'rgba(201,168,76,0.12)',
-    imageUrl: '/images/office-1.jpg',
-    description:
-      'Executive management suites and corporate facilities offering panoramic 360-degree vistas across Ghaziabad and the Meerut Expressway corridor.',
-    highlights: [
-      'Executive administrative & management suites',
-      'Panoramic 360-degree skyline views across Ghaziabad',
-      'Private reception & express elevator access',
-      'Acoustic insulation & double-glazed architectural glass',
-    ],
-    specs: {
-      height: '3.6m Clear Ceiling',
-      access: 'Express Passenger Elevators',
-      footfall: 'Executive / Corporate',
-    },
-    isComplete: false,
-  },
-  {
     floorNumber: 9,
     label: 'Ninth Floor',
     shortLabel: '9F',
     offeringType: 'STUDIO_APARTMENT',
-    categoryName: 'Executive Studio Apartments',
+    categoryName: 'Studio Apartments',
     accentColor: '#e4c870',
     bgTint: 'rgba(228,200,112,0.12)',
     imageUrl: '/images/studio-apartment-4.jpg',
@@ -91,17 +62,17 @@ export const FLOOR_DIRECTORY: FloorInfo[] = [
     label: 'Eighth Floor',
     shortLabel: '8F',
     offeringType: 'STUDIO_APARTMENT',
-    categoryName: 'Executive Studio Apartments',
+    categoryName: 'Studio Apartments',
     accentColor: '#e4c870',
     bgTint: 'rgba(228,200,112,0.12)',
     imageUrl: '/images/studio-apartment-4.jpg',
     description:
-      'Upper-tier executive studio suites overlooking Meerut Road expressway corridor. Elevated serenity, natural cross-ventilation, and modern interior architecture.',
+      'Upper-tier executive studio suites overlooking the Raj Nagar Extension corridor. Elevated serenity, natural cross-ventilation, and modern interior architecture.',
     highlights: [
       'Upper-tier executive suites crafted for professionals',
       'Optimized natural daylight & continuous cross-ventilation',
       'Designer bathroom fittings & modular joinery provisions',
-      'Direct elevator connectivity to lower dining and retail levels',
+      'Direct elevator connectivity to lower retail and entertainment levels',
     ],
     specs: {
       height: '3.3m Floor-to-Ceiling',
@@ -115,24 +86,24 @@ export const FLOOR_DIRECTORY: FloorInfo[] = [
     label: 'Seventh Floor',
     shortLabel: '7F',
     offeringType: 'STUDIO_APARTMENT',
-    categoryName: '7 Floors Complete Milestone Level',
+    categoryName: 'Studio Apartments',
     accentColor: '#e4c870',
     bgTint: 'rgba(228,200,112,0.14)',
     imageUrl: '/images/studio-apartment-3.jpg',
     description:
-      'Marking the official construction milestone — 7 FLOORS COMPLETE. Premium studio apartments with unobstructed western horizon views and high-spec structural execution.',
+      'Premium studio apartments featuring thoughtful layouts, unobstructed western horizon views, and high-spec architectural execution.',
     highlights: [
-      'Structural milestone achieved: 7 Floors Fully Cast & Complete',
       'Expansive private balconies with open panoramic outlooks',
       'High-grade RCC framed earthquake-resistant structure',
       'Elevator service banks & emergency stairwells',
+      'Dedicated residential utility provisions',
     ],
     specs: {
       height: '3.3m Floor-to-Ceiling',
       access: '8 Elevators',
-      footfall: 'Residential Milestone Level',
+      footfall: 'Residential Living Level',
     },
-    isComplete: true,
+    isComplete: false,
   },
   {
     floorNumber: 6,
@@ -234,37 +205,37 @@ export const FLOOR_DIRECTORY: FloorInfo[] = [
     floorNumber: 2,
     label: 'Second Floor',
     shortLabel: '2F',
-    offeringType: 'DINING',
-    categoryName: 'Curated Dining & Cafés',
-    accentColor: '#fb923c',
-    bgTint: 'rgba(251,146,60,0.12)',
-    imageUrl: '/images/fine-dining-1.jpg',
+    offeringType: 'RETAIL',
+    categoryName: 'Retail Shops',
+    accentColor: '#c9a84c',
+    bgTint: 'rgba(201,168,76,0.12)',
+    imageUrl: '/images/retail-1.jpg',
     description:
-      'A culinary destination combining gourmet specialty dining, vibrant casual cafés, curated indoor seating, and dedicated food service infrastructure.',
+      'Elevated retail shops encircling the central atrium with wide shopping corridors, strong sightlines, and seamless vertical connectivity from the lower retail levels.',
     highlights: [
-      'Curated cluster of fine dining and artisanal casual restaurants',
-      'Spacious indoor dining layouts with vibrant social ambiance',
-      'Specialized commercial kitchen exhaust and gas-bank infrastructure',
-      'Seamless vertical transit linking directly from the retail floors',
+      'Atrium-facing retail shops with clear visual frontage',
+      'Wide marble/granite shopping walkways for effortless movement',
+      'Architecturally illuminated shopfronts & double-height atrium',
+      'Seamless vertical transit linking from the ground and first floors',
     ],
     specs: {
       height: '3.8m Commercial Clearance',
       access: 'Central Atrium Elevators & Vertical Transit',
-      footfall: 'High Lunch, Dinner & Social Footfall',
+      footfall: 'High Retail & Lifestyle Footfall',
     },
-    isComplete: true,
+    isComplete: false,
   },
   {
     floorNumber: 1,
     label: 'First Floor',
     shortLabel: '1F',
     offeringType: 'RETAIL',
-    categoryName: 'Anchor Retail & Lifestyle',
+    categoryName: 'Retail Shops',
     accentColor: '#c9a84c',
     bgTint: 'rgba(201,168,76,0.12)',
     imageUrl: '/images/retail-1.jpg',
     description:
-      'High-traffic retail galleria featuring anchor brand showrooms, fashion boutiques, and lifestyle stores encircling the illuminated central atrium.',
+      'High-traffic retail galleria featuring anchor brand showrooms, fashion boutiques, and lifestyle retail shops encircling the illuminated central atrium.',
     highlights: [
       'Atrium-facing anchor showrooms with unobstructed visual frontage',
       'Effortless vertical transit connectivity from Ground Floor plaza',
@@ -276,37 +247,36 @@ export const FLOOR_DIRECTORY: FloorInfo[] = [
       access: 'Central Transit Core + 8 High-Speed Elevators',
       footfall: 'High Shopping Footfall',
     },
-    isComplete: true,
+    isComplete: false,
   },
   {
     floorNumber: 0,
     label: 'Ground Floor',
     shortLabel: 'GF',
     offeringType: 'RETAIL',
-    categoryName: 'Flagship Retail Plaza',
+    categoryName: 'Retail Shops',
     accentColor: '#c9a84c',
     bgTint: 'rgba(201,168,76,0.16)',
     imageUrl: '/images/retail-1.jpg',
     description:
-      'Prime street-level flagship retail boasting a 30-metre-wide arterial road frontage on Meerut Road. Maximum footfall exposure, double-height facades, and direct vehicular plaza access.',
+      'Prime street-level retail shops boasting a 250 Feet Road Frontage in Raj Nagar Extension. Maximum footfall exposure, double-height facades, and direct vehicular plaza access.',
     highlights: [
-      '30-metre-wide arterial road frontage on high-density Meerut Road',
-      'Double-height architectural shopfronts for global flagship brands',
+      '250 Feet Road Frontage in high-density Raj Nagar Extension',
+      'Double-height architectural shopfronts for flagship brands',
       'Dedicated vehicular drop-off porch and wide landscaped pedestrian plaza',
       'Premium granite paving, architectural lighting & grand entrance portals',
     ],
     specs: {
       height: '4.8m Double-Height Commercial',
-      access: 'Direct Ground Level & Arterial Road Access',
+      access: 'Direct Ground Level & Road Access',
       footfall: 'Maximum Footfall & Street Visibility',
     },
-    isComplete: true,
+    isComplete: false,
   },
 ]
 
 export function FloorExplorer() {
   const [selectedFloorNum, setSelectedFloorNum] = useState<number>(3) // Default to 3F (Entertainment hub)
-  const [viewMode, setViewMode] = useState<'front' | 'aerial'>('front')
   const [isModalOpen, setIsModalOpen] = useState<boolean>(false)
   const [formSubmitting, setFormSubmitting] = useState<boolean>(false)
   const [formStatus, setFormStatus] = useState<{ ok: boolean; message: string } | null>(null)
@@ -319,7 +289,7 @@ export function FloorExplorer() {
     message: '',
   })
 
-  const currentFloor = FLOOR_DIRECTORY.find((f) => f.floorNumber === selectedFloorNum) || FLOOR_DIRECTORY[7]
+  const currentFloor = FLOOR_DIRECTORY.find((f) => f.floorNumber === selectedFloorNum) || FLOOR_DIRECTORY[6]
 
   // Elevator directional controls
   const handleNextFloor = () => {
@@ -443,25 +413,126 @@ export function FloorExplorer() {
             Signature Building Explorer
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white leading-tight">
-            11 Levels of Purpose.{' '}
+            10 Levels of Purpose.{' '}
             <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-[#c9a84c] via-[#e4c870] to-[#c9a84c]">
               Engineered for Excellence.
             </span>
           </h2>
           <p className="mt-4 text-white/60 text-sm sm:text-base leading-relaxed">
             Step into the interactive elevator console to inspect each floor of Rock One Square. From high-visibility
-            flagship retail to Ghaziabad&apos;s premier entertainment hub and executive studio residences.
+            retail shops to Ghaziabad&apos;s premier entertainment floor, modern offices, and studio apartments.
           </p>
-          <div className="mt-3 inline-flex items-center gap-2 text-xs font-medium text-[#c9a84c]/90 bg-[#0a0f1e]/80 px-4 py-1.5 rounded-full border border-[#c9a84c]/20">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#c9a84c]" />
-            <span>Official Milestone: 7 FLOORS COMPLETE &bull; POSSESSION SOON</span>
-          </div>
         </div>
 
-        {/* Main Explorer Console: 3-column architectural dashboard */}
+        {/* Main Explorer Console: 2-column architectural dashboard */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* COLUMN 1: Elevator Control Panel (3 cols) */}
-          <div className="lg:col-span-3 bg-gradient-to-b from-[#0e1628] to-[#070b14] border border-[#c9a84c]/25 rounded-xl p-5 shadow-2xl relative">
+          {/* LEFT COLUMN: Active Floor Detail Split Half-and-Half (8 cols) */}
+          <div className="lg:col-span-8 bg-gradient-to-b from-[#0e1628] to-[#070b14] border border-[#c9a84c]/25 rounded-xl p-6 sm:p-7 shadow-2xl">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+              {/* First Half: Category, Level, Title, Visual Preview & Description */}
+              <div className="flex flex-col justify-between">
+                <div>
+                  {/* Badge & Level Tag */}
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span
+                      className="px-3 py-1 rounded text-xs font-bold tracking-wider uppercase"
+                      style={{
+                        backgroundColor: currentFloor.bgTint,
+                        color: currentFloor.accentColor,
+                        border: `1px solid ${currentFloor.accentColor}50`,
+                      }}
+                    >
+                      {currentFloor.categoryName}
+                    </span>
+                    <span className="font-mono text-xs text-white/50">
+                      LEVEL {currentFloor.floorNumber + 1} OF 10
+                    </span>
+                  </div>
+
+                  {/* Floor Heading */}
+                  <h3 className="font-serif text-2xl sm:text-3xl font-light text-white mb-4">
+                    {currentFloor.label}
+                  </h3>
+
+                  {/* Floor Visual Render */}
+                  <div className="relative w-full h-48 sm:h-52 rounded-xl overflow-hidden border border-[#c9a84c]/30 mb-4 bg-black group shadow-lg">
+                    <Image
+                      src={currentFloor.imageUrl}
+                      alt={currentFloor.categoryName}
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      sizes="(max-width: 1024px) 100vw, 35vw"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-black/20 pointer-events-none" />
+                    <div className="absolute bottom-2.5 inset-x-3 flex items-center justify-between text-xs">
+                      <span className="font-mono text-[#e4c870] font-semibold flex items-center gap-1.5">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#c9a84c]" />
+                        {currentFloor.shortLabel} &bull; Space Visual
+                      </span>
+                      <span className="px-2 py-0.5 rounded bg-black/70 backdrop-blur-sm border border-white/10 text-[10px] text-white/70">
+                        {currentFloor.offeringType.replace('_', ' ')}
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Description */}
+                  <p className="text-white/70 text-sm leading-relaxed">
+                    {currentFloor.description}
+                  </p>
+                </div>
+              </div>
+
+              {/* Second Half: Specs Grid & Action Buttons */}
+              <div className="flex flex-col justify-between md:border-l md:border-white/10 md:pl-6 pt-4 md:pt-0 border-t md:border-t-0 border-white/10">
+                <div>
+                  <span className="text-[11px] font-mono uppercase tracking-widest text-[#c9a84c] block mb-3">
+                    Floor Specifications &amp; Zoning
+                  </span>
+
+                  {/* Quick Spec Metrics Grid */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 rounded-xl bg-black/40 border border-white/10 text-xs mb-6">
+                    <div>
+                      <span className="text-white/40 block text-[11px] mb-0.5">Clearance</span>
+                      <span className="text-white font-medium">{currentFloor.specs.height}</span>
+                    </div>
+                    <div>
+                      <span className="text-white/40 block text-[11px] mb-0.5">Transit Link</span>
+                      <span className="text-white font-medium">{currentFloor.specs.access}</span>
+                    </div>
+                    <div className="sm:col-span-2 pt-2.5 border-t border-white/10">
+                      <span className="text-white/40 block text-[11px] mb-0.5">Zoning Purpose</span>
+                      <span className="text-white font-medium">{currentFloor.specs.footfall}</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* CTAs */}
+                <div className="space-y-3 pt-4 border-t border-white/10">
+                  <button
+                    type="button"
+                    onClick={() => setIsModalOpen(true)}
+                    className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-gradient-to-r from-[#c9a84c] to-[#e4c870] hover:from-[#d8b75b] hover:to-[#f0d47f] text-[#060a14] font-semibold text-sm shadow-lg shadow-[#c9a84c]/20 transition-all transform active:scale-[0.98]"
+                  >
+                    <span>Enquire About {currentFloor.shortLabel}</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
+                    }}
+                    className="w-full py-2.5 px-4 rounded-lg bg-white/5 hover:bg-white/10 text-white/80 hover:text-white text-xs font-medium border border-white/10 transition-all text-center"
+                  >
+                    Schedule Guided Site Inspection
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* RIGHT COLUMN: Interactive Elevator Control Panel (4 cols) */}
+          <div className="lg:col-span-4 bg-gradient-to-b from-[#0e1628] to-[#070b14] border border-[#c9a84c]/25 rounded-xl p-5 shadow-2xl relative">
             {/* Subtle metallic top screws */}
             <div className="flex justify-between items-center mb-4 pb-3 border-b border-[#c9a84c]/20">
               <div className="flex items-center gap-2">
@@ -476,8 +547,7 @@ export function FloorExplorer() {
             {/* Digital Indicator Display Screen */}
             <div className="bg-[#03060c] border border-[#c9a84c]/40 rounded-lg p-4 mb-5 text-center shadow-inner relative overflow-hidden">
               <div className="text-[10px] font-mono tracking-widest text-[#c9a84c]/70 uppercase mb-1 flex items-center justify-center gap-2">
-                
-                <span className="text-white/60">LEVEL {currentFloor.floorNumber}/10</span>
+                <span className="text-white/60">LEVEL {currentFloor.floorNumber + 1}/10</span>
               </div>
               <div className="flex items-center justify-center gap-3">
                 <span className="text-3xl sm:text-4xl font-mono font-bold text-transparent bg-clip-text bg-gradient-to-b from-[#fff2c2] to-[#c9a84c]">
@@ -489,9 +559,7 @@ export function FloorExplorer() {
               </div>
               <div className="mt-2 pt-2 border-t border-white/10 flex items-center justify-between text-[10px] text-white/50 font-mono">
                 <span>TRANSIT: 8 LIFTS</span>
-                <span className={currentFloor.isComplete ? 'text-emerald-400 font-semibold' : 'text-[#e4c870]'}>
-                  {currentFloor.isComplete ? 'STRUCTURE DONE' : 'UNDER CONSTR.'}
-                </span>
+                <span className="text-[#e4c870]">ACTIVE FLOOR</span>
               </div>
             </div>
 
@@ -500,7 +568,7 @@ export function FloorExplorer() {
               <button
                 type="button"
                 onClick={handleNextFloor}
-                disabled={selectedFloorNum === 10}
+                disabled={selectedFloorNum === 9}
                 className="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white/5 hover:bg-[#c9a84c]/20 disabled:opacity-30 disabled:cursor-not-allowed border border-white/10 hover:border-[#c9a84c]/40 text-xs font-medium text-white transition-all"
                 aria-label="Go to upper floor"
               >
@@ -519,7 +587,7 @@ export function FloorExplorer() {
               </button>
             </div>
 
-            {/* Vertical Floor Buttons (10F down to GF) */}
+            {/* Vertical Floor Buttons (9F down to GF) */}
             <div className="space-y-1.5 max-h-[380px] overflow-y-auto pr-1 select-none scrollbar-thin scrollbar-thumb-[#c9a84c]/30">
               {FLOOR_DIRECTORY.map((floor) => {
                 const isActive = floor.floorNumber === selectedFloorNum
@@ -549,16 +617,11 @@ export function FloorExplorer() {
                         <span className={`text-xs font-medium leading-tight ${isActive ? 'text-white' : 'text-white/80'}`}>
                           {floor.label}
                         </span>
-                        <span className="text-[10px] text-white/40 leading-none mt-0.5 truncate max-w-[120px]">
-                          {floor.offeringType.replace('_', ' ')}
+                        <span className="text-[10px] text-white/40 leading-none mt-0.5 truncate max-w-[140px]">
+                          {floor.categoryName}
                         </span>
                       </div>
                     </div>
-                    {floor.floorNumber === 7 && (
-                      <span className="text-[9px] uppercase tracking-tighter px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-300 font-semibold border border-amber-400/30">
-                        7F Done
-                      </span>
-                    )}
                   </button>
                 )
               })}
@@ -576,227 +639,6 @@ export function FloorExplorer() {
                 }`}
               >
                 <span>[ G ] Direct Ground Floor Access</span>
-              </button>
-            </div>
-          </div>
-
-          {/* COLUMN 2: Architectural Elevation Render with Interactive Floor Locator (5 cols) */}
-          <div className="lg:col-span-5 bg-gradient-to-b from-[#0a0f1e] to-[#060a14] border border-[#c9a84c]/20 rounded-xl p-4 sm:p-5 shadow-2xl relative flex flex-col">
-            {/* Elevation View Toggle Header */}
-            <div className="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
-              <div className="flex items-center gap-2">
-                <Layers className="w-4 h-4 text-[#c9a84c]" />
-                <span className="text-xs uppercase font-medium tracking-wider text-white/80">
-                  Elevation Cross-Section
-                </span>
-              </div>
-              <div className="inline-flex rounded-lg bg-black/40 p-1 border border-white/10 text-xs">
-                <button
-                  type="button"
-                  onClick={() => setViewMode('front')}
-                  className={`px-2.5 py-1 rounded-md transition-all ${
-                    viewMode === 'front'
-                      ? 'bg-[#c9a84c] text-[#060a14] font-semibold'
-                      : 'text-white/60 hover:text-white'
-                  }`}
-                >
-                  Front Dusk
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setViewMode('aerial')}
-                  className={`px-2.5 py-1 rounded-md transition-all ${
-                    viewMode === 'aerial'
-                      ? 'bg-[#c9a84c] text-[#060a14] font-semibold'
-                      : 'text-white/60 hover:text-white'
-                  }`}
-                >
-                  Aerial View
-                </button>
-              </div>
-            </div>
-
-            {/* Building Render Frame with Floor Hotspots */}
-            <div className="relative rounded-lg overflow-hidden border border-[#c9a84c]/30 shadow-inner group aspect-[4/5] sm:aspect-[3/4] bg-black">
-              {/* Image asset */}
-              <Image
-                src={viewMode === 'front' ? '/images/building-front.jpg' : '/images/building-aerial.jpg'}
-                alt="Rock One Square Architectural Elevation"
-                fill
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
-                sizes="(max-width: 768px) 100vw, 40vw"
-                priority
-              />
-
-              {/* Dark architectural vignette overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/40 pointer-events-none" />
-
-              {/* 7 Floors Complete milestone banner overlay */}
-              <div className="absolute top-3 left-3 z-20">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-[#c9a84c]/50 text-[#e4c870] text-[11px] font-semibold">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                  <span>7 FLOORS COMPLETE</span>
-                </div>
-              </div>
-
-              {/* Active Floor Locator Guideline & Tag */}
-              {/* Stacked floor bands overlayed over elevation */}
-              <div className="absolute inset-0 z-10 flex flex-col justify-end pointer-events-auto">
-                {/* 11 horizontal slices from 10 down to 0 */}
-                {FLOOR_DIRECTORY.map((floor) => {
-                  const isActive = floor.floorNumber === selectedFloorNum
-                  return (
-                    <div
-                      key={floor.floorNumber}
-                      onClick={() => setSelectedFloorNum(floor.floorNumber)}
-                      className={`relative flex-1 cursor-pointer transition-all duration-300 border-t ${
-                        isActive
-                          ? 'bg-[#c9a84c]/30 border-[#e4c870] shadow-[0_0_20px_rgba(201,168,76,0.6)]'
-                          : 'border-white/5 hover:bg-white/10'
-                      }`}
-                      title={`${floor.shortLabel} — ${floor.categoryName}`}
-                    >
-                      {isActive && (
-                        <div className="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-2">
-                          <span className="px-2 py-0.5 rounded bg-black/80 text-[#e4c870] font-mono text-[10px] font-bold border border-[#c9a84c] shadow-lg animate-pulse">
-                            ACTIVE &bull; {floor.shortLabel}
-                          </span>
-                        </div>
-                      )}
-                    </div>
-                  )
-                })}
-              </div>
-
-              {/* Bottom floor label bar */}
-              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/80 to-transparent p-4 z-20 pointer-events-none">
-                <p className="text-xs font-mono text-[#c9a84c]">
-                  POINTING TO: {currentFloor.shortLabel} &bull; {currentFloor.label.toUpperCase()}
-                </p>
-                <p className="text-white text-sm font-serif font-light">{currentFloor.categoryName}</p>
-              </div>
-            </div>
-
-            <p className="text-[11px] text-white/40 mt-3 text-center italic">
-              * Click any horizontal level on the building render or use the elevator panel to inspect details.
-            </p>
-          </div>
-
-          {/* COLUMN 3: Dynamic Floor Specification Console (4 cols) */}
-          <div className="lg:col-span-4 bg-gradient-to-b from-[#0e1628] to-[#070b14] border border-[#c9a84c]/25 rounded-xl p-6 shadow-2xl flex flex-col justify-between">
-            <div>
-              {/* Badge & Level Tag */}
-              <div className="flex items-center justify-between mb-4">
-                <span
-                  className="px-3 py-1 rounded text-xs font-bold tracking-wider uppercase"
-                  style={{
-                    backgroundColor: currentFloor.bgTint,
-                    color: currentFloor.accentColor,
-                    border: `1px solid ${currentFloor.accentColor}50`,
-                  }}
-                >
-                  {currentFloor.categoryName}
-                </span>
-                <span className="font-mono text-xs text-white/50">LEVEL {currentFloor.floorNumber} OF 10</span>
-              </div>
-
-              {/* Floor Heading */}
-              <h3 className="font-serif text-2xl sm:text-3xl font-light text-white mb-2">
-                {currentFloor.label}
-              </h3>
-
-              {/* Status Indicator */}
-              <div className="flex items-center gap-2 mb-4">
-                <div
-                  className={`w-2 h-2 rounded-full ${
-                    currentFloor.isComplete ? 'bg-emerald-400' : 'bg-amber-400'
-                  }`}
-                />
-                <span className="text-xs font-medium text-white/70">
-                  {currentFloor.isComplete
-                    ? 'Structure Complete — 7 Floors Milestone achieved'
-                    : 'Upper Level — In Active Development (Possession Soon)'}
-                </span>
-              </div>
-
-              {/* Floor Visual Render */}
-              <div className="relative w-full h-44 rounded-xl overflow-hidden border border-[#c9a84c]/30 mb-4 bg-black group shadow-lg">
-                <Image
-                  src={currentFloor.imageUrl}
-                  alt={currentFloor.categoryName}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  sizes="(max-width: 1024px) 100vw, 30vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-black/20 pointer-events-none" />
-                <div className="absolute bottom-2.5 inset-x-3 flex items-center justify-between text-xs">
-                  <span className="font-mono text-[#e4c870] font-semibold flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#c9a84c]" />
-                    {currentFloor.shortLabel} &bull; Space Visual
-                  </span>
-                  <span className="px-2 py-0.5 rounded bg-black/70 backdrop-blur-sm border border-white/10 text-[10px] text-white/70">
-                    {currentFloor.offeringType.replace('_', ' ')}
-                  </span>
-                </div>
-              </div>
-
-              {/* Description */}
-              <p className="text-white/70 text-sm leading-relaxed mb-6 pb-4 border-b border-white/10">
-                {currentFloor.description}
-              </p>
-
-              {/* Architectural Highlights */}
-              <div className="mb-6">
-                <h4 className="text-xs font-semibold uppercase tracking-wider text-[#c9a84c] mb-3 flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5" />
-                  Verified Specifications
-                </h4>
-                <ul className="space-y-2.5">
-                  {currentFloor.highlights.map((highlight, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5 text-xs text-white/80 leading-snug">
-                      <Check className="w-4 h-4 text-[#c9a84c] flex-shrink-0 mt-0.5" />
-                      <span>{highlight}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Quick Spec Metrics Grid */}
-              <div className="grid grid-cols-2 gap-2 mb-6 p-3 rounded-lg bg-black/40 border border-white/5 text-[11px]">
-                <div>
-                  <span className="text-white/40 block">Clearance</span>
-                  <span className="text-white font-medium">{currentFloor.specs.height}</span>
-                </div>
-                <div>
-                  <span className="text-white/40 block">Transit Link</span>
-                  <span className="text-white font-medium">{currentFloor.specs.access}</span>
-                </div>
-                <div className="col-span-2 pt-1 border-t border-white/5">
-                  <span className="text-white/40 block">Zoning Purpose</span>
-                  <span className="text-white font-medium">{currentFloor.specs.footfall}</span>
-                </div>
-              </div>
-            </div>
-
-            {/* CTAs */}
-            <div className="space-y-2.5 pt-4 border-t border-white/10">
-              <button
-                type="button"
-                onClick={() => setIsModalOpen(true)}
-                className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-gradient-to-r from-[#c9a84c] to-[#e4c870] hover:from-[#d8b75b] hover:to-[#f0d47f] text-[#060a14] font-semibold text-sm shadow-lg shadow-[#c9a84c]/20 transition-all transform active:scale-[0.98]"
-              >
-                <span>Enquire About {currentFloor.shortLabel}</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
-                }}
-                className="w-full py-2.5 px-4 rounded-lg bg-white/5 hover:bg-white/10 text-white/80 hover:text-white text-xs font-medium border border-white/10 transition-all text-center"
-              >
-                Schedule Guided Site Inspection
               </button>
             </div>
           </div>

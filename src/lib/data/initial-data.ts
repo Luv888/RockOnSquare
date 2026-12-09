@@ -16,7 +16,7 @@ export const INITIAL_PROJECT: Project = {
   name: 'Rock One Square',
   tagline: 'DESIGNED TO ELEVATE EVERY EXPERIENCE.',
   description:
-    'Spread across one acre, ROCK ONE SQUARE is a thoughtfully planned mixed-use destination that brings together four distinct verticals — Retail, Entertainment, Modern Offices and Studio Apartments — under one landmark address. From vibrant retail spaces and immersive entertainment to contemporary workspaces and modern urban living, every level is designed to create a more enriching experience.',
+    'Spread across ~2 Lakh Sq. Ft., ROCK ONE SQUARE is a thoughtfully planned mixed-use destination that brings together four distinct verticals — Retail, Entertainment, Modern Offices and Studio Apartments — under one landmark address. From vibrant retail spaces and immersive entertainment to contemporary workspaces and modern urban living, every level is designed to create a more enriching experience.',
   developerName: 'Senflore Hospitality LLP',
   address: 'Raj Nagar Extension',
   city: 'Ghaziabad',
@@ -25,12 +25,12 @@ export const INITIAL_PROJECT: Project = {
   pincode: '201003',
   latitude: 28.6765,
   longitude: 77.4369,
-  siteAreaAcres: 1.0,
+  siteAreaAcres: undefined,
   builtUpAreaSqm: 16929,
-  roadFrontageMtr: 30,
-  totalFloors: 11,
-  completedFloors: 7,
-  constructionStatus: '7 floors complete — progressing ahead of schedule',
+  roadFrontageMtr: undefined,
+  totalFloors: 10,
+  completedFloors: 0,
+  constructionStatus: 'Active construction across 10 floors — possession soon',
   status: 'PUBLISHED',
 }
 
@@ -43,13 +43,13 @@ export const INITIAL_OFFERINGS: Offering[] = [
     title: 'Retail',
     shortDesc: 'Visibility That Creates Opportunity.',
     description:
-      'Designed for brands that aspire to stand out, the retail spaces at ROCK ONE SQUARE combine a prominent commercial presence with the potential to attract attention and footfall. With a 30-metre-wide arterial road in front, retail takes centre stage in a destination designed around visibility and engagement.',
-    floorInfo: 'Ground & 1st Floor',
+      'Designed for brands that aspire to stand out, the retail spaces at ROCK ONE SQUARE combine a prominent commercial presence with the potential to attract attention and footfall. With a 250 Feet Road Frontage in front, retail takes centre stage in a destination designed around visibility and engagement.',
+    floorInfo: 'Ground, 1st & 2nd Floor',
     highlights: [
-      '30-metre-wide arterial road frontage.',
+      '250 Feet Road Frontage.',
       'Prominent double-height atrium visibility',
       'High footfall pedestrian plaza',
-      'Direct arterial road access with dedicated parking',
+      'Direct road access with dedicated parking',
     ],
     sortOrder: 0,
     status: 'PUBLISHED',
@@ -122,9 +122,9 @@ export const INITIAL_FLOORS: Floor[] = [
     shortLabel: 'GF',
     offeringType: 'RETAIL',
     description:
-      'High-visibility flagship retail with direct access to Meerut Road. Features a 30m arterial road frontage, premium granite and glass finishes, and maximum footfall positioning.',
+      'High-visibility flagship retail with direct access in Raj Nagar Extension. Features a 250 Feet Road Frontage, premium granite and glass finishes, and maximum footfall positioning.',
     highlights: [
-      '30-metre-wide arterial road frontage',
+      '250 Feet Road Frontage',
       'Flagship double-height retail facades',
       'Direct vehicular drop-off & pedestrian plaza',
       'Granite and tile luxury finishes',
@@ -158,16 +158,16 @@ export const INITIAL_FLOORS: Floor[] = [
     floorNumber: 2,
     floorLabel: 'Second Floor',
     shortLabel: '2F',
-    offeringType: 'DINING',
+    offeringType: 'RETAIL',
     description:
-      'Curated culinary destination featuring fine dining, quick-service eateries, and spacious indoor social dining zones.',
+      'Elevated retail shops encircling the central atrium with wide shopping corridors, strong sightlines, and seamless vertical connectivity.',
     highlights: [
-      'Curated gourmet restaurant cluster',
-      'Contemporary indoor restaurant and café spaces',
-      'Dedicated exhaust & kitchen infrastructure',
-      'Expansive seating with atrium views',
+      'Atrium-facing retail shops',
+      'Wide lifestyle shopping corridors',
+      'Architecturally illuminated shopfronts',
+      'Seamless vertical transit access',
     ],
-    imageUrls: ['/images/fine-dining-1.jpg'],
+    imageUrls: ['/images/retail-1.jpg'],
     sortOrder: 2,
     status: 'PUBLISHED',
   },
@@ -255,12 +255,12 @@ export const INITIAL_FLOORS: Floor[] = [
     shortLabel: '7F',
     offeringType: 'STUDIO_APARTMENT',
     description:
-      '7 Floors Complete milestone level. Premium studio apartments with unobstructed western horizon views and high-spec architectural finishes.',
+      'Premium studio apartments with unobstructed western horizon views and high-spec architectural finishes.',
     highlights: [
-      '7 Floors Complete — structure executed',
       'Premium specifications & wide balconies',
       'Acoustic double-glazed windows',
       'Elevator service banks',
+      'Dedicated residential utility provisions',
     ],
     imageUrls: ['/images/studio-apartment-3.jpg'],
     sortOrder: 7,
@@ -274,7 +274,7 @@ export const INITIAL_FLOORS: Floor[] = [
     shortLabel: '8F',
     offeringType: 'STUDIO_APARTMENT',
     description:
-      'Upper-level executive studio apartments overlooking Meerut Road expressway corridor. Elevated serenity, ventilation, and natural daylight.',
+      'Upper-level executive studio apartments overlooking the Raj Nagar Extension corridor. Elevated serenity, ventilation, and natural daylight.',
     highlights: [
       'Upper-tier executive suites',
       'Elevated cross-ventilation & sunlight',
@@ -302,25 +302,6 @@ export const INITIAL_FLOORS: Floor[] = [
     ],
     imageUrls: ['/images/studio-apartment-4.jpg'],
     sortOrder: 9,
-    status: 'PUBLISHED',
-  },
-  {
-    id: 'floor-10',
-    projectId: 'proj-rock-one-square',
-    floorNumber: 10,
-    floorLabel: 'Tenth Floor',
-    shortLabel: '10F',
-    offeringType: 'OFFICE',
-    description:
-      'Executive management facilities and corporate administrative suites with panoramic views of the National Capital Region.',
-    highlights: [
-      'Executive administrative facilities',
-      'Executive management suites',
-      'Unmatched 360-degree skyline views',
-      'Acoustic insulation & double-glazed architectural glass',
-    ],
-    imageUrls: ['/images/fine-dining-1.jpg', '/images/building-aerial.jpg'],
-    sortOrder: 10,
     status: 'PUBLISHED',
   },
 ]
@@ -439,7 +420,7 @@ export function normalizeFaqRecord<T extends { id: string; question: string; ans
   if (question.toLowerCase().includes('construction status')) {
     question = 'What is the current construction status?'
     answer =
-      'Rock One Square has officially achieved a major structural milestone with 7 FLOORS COMPLETE. RCC superstructure casting is executed up to the 7th floor level. Work is progressing steadily toward the upper suites, with possession scheduled soon. Prospective buyers and tenants are welcome to schedule guided on-site inspections.'
+      'Construction at Rock One Square is actively progressing across the 10-floor (Ground + 9) mixed-use development, with possession scheduled soon. Prospective buyers and tenants are welcome to schedule guided on-site inspections.'
   }
 
   // 6. RERA FAQ
@@ -460,7 +441,7 @@ export const INITIAL_FAQS: FAQ[] = [
   {
     id: 'faq-1',
     question: 'Where is Rock One Square located?',
-    answer: 'Rock One Square is strategically located in Raj Nagar Extension, Ghaziabad, Uttar Pradesh — with direct frontage on a 30-metre-wide arterial road connected to Meerut Road and the Delhi–Meerut Expressway corridor.',
+    answer: 'Rock One Square is strategically located in Raj Nagar Extension, Ghaziabad, Uttar Pradesh — with a 250 Feet Road Frontage and strong connectivity to the Delhi–Meerut Expressway corridor.',
     sortOrder: 0,
     isPublished: true,
   },
@@ -502,7 +483,7 @@ export const INITIAL_FAQS: FAQ[] = [
   {
     id: 'faq-7',
     question: 'What is the current construction status?',
-    answer: 'Rock One Square has officially achieved a major structural milestone with 7 FLOORS COMPLETE. RCC superstructure casting is executed up to the 7th floor level. Work is progressing steadily toward the upper suites, with possession scheduled soon. Prospective buyers and tenants are welcome to schedule guided on-site inspections.',
+    answer: 'Construction at Rock One Square is actively progressing across the 10-floor (Ground + 9) mixed-use development, with possession scheduled soon. Prospective buyers and tenants are welcome to schedule guided on-site inspections.',
     sortOrder: 6,
     isPublished: true,
   },
@@ -522,7 +503,7 @@ export const INITIAL_BANNERS: Banner[] = [
     title: 'ROCK ONE SQUARE',
     subtitle: 'DESIGNED TO ELEVATE EVERY EXPERIENCE.',
     description: 'Retail. Entertainment. Modern Offices. Studio Apartments.',
-    badge: '7 FLOORS COMPLETE | POSSESSION SOON',
+    badge: 'POSSESSION SOON',
     imageUrl: '/images/building-front.jpg',
     ctaLabel: 'Explore Building Explorer',
     ctaUrl: '#explorer',
@@ -551,7 +532,7 @@ export const INITIAL_BANNERS: Banner[] = [
     projectId: 'proj-rock-one-square',
     title: 'THE BIGGEST GAMING ZONE IN GHAZIABAD',
     subtitle: 'TAKE ENTERTAINMENT TO THE NEXT LEVEL.',
-    description: 'The biggest gaming zone in Ghaziabad. Immersive virtual reality, dynamic arcade arenas, and family recreation spanning the expansive 3rd floor entertainment level.',
+    description: 'The biggest gaming zone in Ghaziabad—offering immersive virtual reality, dynamic arcade arenas, and family entertainment across an entire 3rd-floor destination.',
     badge: 'TAKE ENTERTAINMENT TO THE NEXT LEVEL.',
     imageUrl: '/images/gaming-zone-bumper-cars.png',
     ctaLabel: 'Explore Verticals',
@@ -569,12 +550,12 @@ export const INITIAL_CONSTRUCTION_UPDATES: ConstructionUpdate[] = [
     projectId: 'proj-rock-one-square',
     title: 'The Vision Is Taking Shape',
     description:
-      'The vision of ROCK ONE SQUARE is steadily becoming reality, with construction progressing ahead of schedule. Every completed floor brings this landmark destination closer to welcoming a new generation of businesses, experiences and modern urban lifestyles.',
+      'The vision of ROCK ONE SQUARE is steadily becoming reality, with construction progressing ahead of schedule across all 10 floors. Every stage brings this landmark destination closer to welcoming a new generation of businesses, experiences and modern urban lifestyles.',
     updateDate: '2025-02-15T00:00:00.000Z',
-    floorsCompleted: 7,
-    overallProgress: 64,
+    floorsCompleted: 0,
+    overallProgress: 100,
     isMilestone: true,
-    milestoneLabel: '7 FLOORS COMPLETE.',
+    milestoneLabel: 'POSSESSION SOON.',
     photoUrls: [],
     isPublished: true,
     sortOrder: 0,
@@ -585,10 +566,10 @@ export const INITIAL_SITE_SETTINGS: SiteSetting[] = [
   { id: 'setting-1', key: 'business.name', label: 'Business Name', value: 'Rock One Square', group: 'Business', isPublic: true },
   { id: 'setting-2', key: 'business.developer', label: 'Developer Name', value: 'Senflore Hospitality LLP', group: 'Business', isPublic: true },
   { id: 'setting-3', key: 'business.tagline', label: 'Tagline', value: 'DESIGNED TO ELEVATE EVERY EXPERIENCE.', group: 'Business', isPublic: true },
-  { id: 'setting-4', key: 'contact.address', label: 'Address', value: 'Meerut Road, Raj Nagar Extension, Ghaziabad, Uttar Pradesh — 201003', group: 'Contact', isPublic: true },
+  { id: 'setting-4', key: 'contact.address', label: 'Address', value: 'Raj Nagar Extension, Ghaziabad, Uttar Pradesh — 201003', group: 'Contact', isPublic: true },
   { id: 'setting-5', key: 'contact.phone', label: 'Sales Phone', value: '+919999092951', group: 'Contact', isPublic: true },
   { id: 'setting-6', key: 'contact.whatsapp', label: 'WhatsApp Number', value: '919999092951', group: 'Contact', isPublic: false },
-  { id: 'setting-7', key: 'location.mapsUrl', label: 'Google Maps Link', value: 'https://share.google/CG0Amb2c0gFphTZIf', group: 'Location', isPublic: true },
+  { id: 'setting-7', key: 'location.mapsUrl', label: 'Google Maps Link', value: 'https://www.google.com/maps?rlz=1C1ONGR_enIN1038IN1038&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg8MgYIAhBFGDwyBggDEEUYPNIBBzY1NGowajeoAgCwAgA&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KadyCv2Y8Qw5Me5eRwohxbRO&daddr=Rock+One+Sqaure,+1001,+Ghaziabad,+Uttar+Pradesh+201003', group: 'Location', isPublic: true },
   { id: 'setting-8', key: 'contact.hours', label: 'Business Hours', value: 'Monday to Sunday, 10 AM–9 PM', group: 'Contact', isPublic: true },
 ]
 

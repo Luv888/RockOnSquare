@@ -40,7 +40,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     id: 'banner-1',
     navNumber: '01',
     navLabel: 'Rock One Square',
-    badge: '7 FLOORS COMPLETE | POSSESSION SOON',
+    badge: 'POSSESSION SOON',
     title: 'ROCK ONE SQUARE',
     subtitle: 'DESIGNED TO ELEVATE EVERY EXPERIENCE.',
     description: 'Retail. Entertainment. Modern Offices. Studio Apartments.',
@@ -81,7 +81,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'THE BIGGEST GAMING ZONE IN GHAZIABAD',
     subtitle: 'TAKE ENTERTAINMENT TO THE NEXT LEVEL.',
     description:
-      'The biggest gaming zone in Ghaziabad. Immersive virtual reality, dynamic arcade arenas, and family recreation spanning the expansive 3rd floor entertainment level.',
+      'The biggest gaming zone in Ghaziabad—offering immersive virtual reality, dynamic arcade arenas, and family entertainment across an entire 3rd-floor destination.',
     imageUrl: '/images/gaming-zone-bumper-cars.png',
     imagePosition: 'object-center lg:object-[center_40%]',
     objectFit: 'object-cover',
@@ -423,7 +423,7 @@ export function HeroSection({ banners }: HeroSectionProps) {
               <Building2 className="w-4 h-4 text-[#c9a84c]" />
             </div>
             <div>
-              <p className="text-white font-medium text-xs sm:text-sm">~1 Acre</p>
+              <p className="text-white font-medium text-xs sm:text-sm">~2 Lakh Sq. Ft.</p>
               <p className="text-white/45 text-[11px]">Mixed-Use Campus</p>
             </div>
           </div>
@@ -433,8 +433,8 @@ export function HeroSection({ banners }: HeroSectionProps) {
               <Layers className="w-4 h-4 text-[#c9a84c]" />
             </div>
             <div>
-              <p className="text-white font-medium text-xs sm:text-sm">30 Metres</p>
-              <p className="text-white/45 text-[11px]">Arterial Frontage</p>
+              <p className="text-white font-medium text-xs sm:text-sm">250 Feet</p>
+              <p className="text-white/45 text-[11px]">Road Frontage</p>
             </div>
           </div>
 
@@ -443,7 +443,7 @@ export function HeroSection({ banners }: HeroSectionProps) {
               <CheckCircle2 className="w-4 h-4 text-[#c9a84c]" />
             </div>
             <div>
-              <p className="text-white font-medium text-xs sm:text-sm">7 Floors Complete</p>
+              <p className="text-white font-medium text-xs sm:text-sm">10 Floors Total</p>
               <p className="text-white/45 text-[11px]">Possession Soon</p>
             </div>
           </div>
@@ -454,7 +454,7 @@ export function HeroSection({ banners }: HeroSectionProps) {
             </div>
             <div>
               <p className="text-white font-medium text-xs sm:text-sm">4 Verticals</p>
-              <p className="text-white/45 text-[11px]">Retail • Dining • Offices • Suites</p>
+              <p className="text-white/45 text-[11px]">Retail • Dining • Offices • Studios</p>
             </div>
           </div>
         </div>
