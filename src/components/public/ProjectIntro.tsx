@@ -4,18 +4,18 @@ import { Store, Gamepad2, Briefcase, Home, ShieldCheck, Sparkles, MapPin } from 
 
 export function ProjectIntro() {
   const stats = [
-    { value: '~1 Acre', label: 'Land Parcel', sub: 'Prime Raj Nagar Extn' },
-    { value: '30 Metres', label: 'Road Frontage', sub: 'High-Visibility Meerut Road' },
-    { value: '7 Floors', label: 'Complete', sub: 'Milestone Achieved' },
-    { value: '4 Verticals', label: 'Ecosystem', sub: 'Retail . Entertainment . Modern Offices . Studio Apartments' },
+    { value: '~2 Lakh Sq. Ft.', label: 'Campus Area', sub: 'Prime Raj Nagar Extn' },
+    { value: '250 Feet', label: 'Road Frontage', sub: 'High-Visibility Corridor' },
+    { value: '10 Floors', label: 'Ground + 9', sub: 'Possession Soon' },
+    { value: '4 Verticals', label: 'Lifestyle Destination', sub: 'Retail . Entertainment . Modern Offices . Studio Apartments' },
   ]
 
   const verticals = [
     {
       icon: Store,
       label: 'Retail',
-      highlight: '30m Frontage & Central Atrium',
-      desc: 'Prime street-level visibility on Meerut Road, paired with a central atrium that brings natural light, open sightlines, and smooth customer flow across retail spaces.',
+      highlight: '250 Feet Frontage & Central Atrium',
+      desc: 'Prime street-level visibility in Raj Nagar Extension, paired with a central atrium that brings natural light, open sightlines, and smooth customer flow across retail spaces.',
     },
     {
       icon: Gamepad2,
@@ -61,7 +61,7 @@ export function ProjectIntro() {
             </p>
 
             <p className="text-white/70 text-sm sm:text-base leading-relaxed">
-              Spread across one acre, ROCK ONE SQUARE is a thoughtfully planned mixed-use destination that brings together four distinct verticals &mdash; Retail, Entertainment, Modern Offices and Studio Apartments &mdash; under one landmark address.
+              Spread across ~2 Lakh Sq. Ft., ROCK ONE SQUARE is a thoughtfully planned mixed-use destination that brings together four distinct verticals &mdash; Retail, Entertainment, Modern Offices and Studio Apartments &mdash; under one landmark address.
             </p>
 
             <p className="text-white/60 text-sm sm:text-base leading-relaxed">
@@ -104,9 +104,9 @@ export function ProjectIntro() {
               <div className="absolute bottom-4 inset-x-4 z-10 flex items-center justify-between text-xs">
                 <div className="flex items-center gap-1.5 text-white/90 font-medium">
                   <MapPin className="w-3.5 h-3.5 text-[#c9a84c]" />
-                  <span>Meerut Road, Raj Nagar Extension</span>
+                  <span>Raj Nagar Extension</span>
                 </div>
-                <span className="text-[#c9a84c] font-mono font-semibold">~1 ACRE SITE</span>
+                <span className="text-[#c9a84c] font-mono font-semibold">~2 LAKH SQ. FT.</span>
               </div>
             </div>
 

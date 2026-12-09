@@ -34,8 +34,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     categoryLabel: 'Architecture',
     imageUrl: '/images/building-front.jpg',
     aspect: 'wide',
-    caption: 'Direct 30-metre Meerut Road frontage with double-height retail and multi-level illuminated facade.',
-    details: 'Master elevation rendering showing the ground-level plaza, central atrium glazing, and 11-level mixed-use superstructure.',
+    caption: 'Direct 250 Feet Road Frontage with double-height retail and multi-level illuminated facade.',
+    details: 'Master elevation rendering showing the ground-level plaza, central atrium glazing, and 10-level mixed-use superstructure.',
   },
   {
     id: 'gal-arch-2',
@@ -44,7 +44,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     categoryLabel: 'Architecture',
     imageUrl: '/images/building-aerial.jpg',
     aspect: 'wide',
-    caption: 'Full 1-acre masterplan visualization highlighting vertical zoning, parking access, and Meerut Road connectivity.',
+    caption: 'Full ~2 Lakh Sq. Ft. masterplan visualization highlighting vertical zoning, parking access, and Raj Nagar Extension connectivity.',
     details: 'Comprehensive aerial perspective illustrating the complete integration of retail, entertainment, offices, and studio residences.',
   },
 
@@ -128,7 +128,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     categoryLabel: 'Studio Apartments',
     imageUrl: '/images/studio-apartment-4.jpg',
     aspect: 'wide',
-    caption: 'Wide-angle perspective of executive studio suite capturing open skyline vistas along Meerut Road.',
+    caption: 'Wide-angle perspective of executive studio suite capturing open skyline vistas across Raj Nagar Extension.',
     details: 'Ideal for corporate leases and executive second homes positioned in Raj Nagar Extension’s growth corridor.',
   },
 
@@ -162,8 +162,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     categoryLabel: 'Retail',
     imageUrl: '/images/retail-1.jpg',
     aspect: 'landscape',
-    caption: 'Prime 30-metre Meerut Road frontage with double-height retail facades and maximum commercial footfall.',
-    details: 'Ground and 1st floor retail galleria with continuous vertical transit, wide pedestrian plazas, and granite paving.',
+    caption: 'Prime 250 Feet Road Frontage with double-height retail facades and maximum commercial footfall.',
+    details: 'Ground to 2nd floor retail galleria with continuous vertical transit, wide pedestrian plazas, and granite paving.',
   },
 ]
 

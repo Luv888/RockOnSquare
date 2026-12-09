@@ -469,7 +469,7 @@ export function FloorFormClient({ id, initialFloor }: FloorFormProps) {
             id="highlights"
             name="highlights"
             rows={3}
-            placeholder="30-metre arterial road frontage&#10;Double-height retail facades&#10;Direct plaza access"
+            placeholder="250 Feet Road Frontage&#10;Double-height retail facades&#10;Direct plaza access"
             value={form.highlights}
             onChange={handleChange}
             className={inputClass}

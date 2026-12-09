@@ -37,19 +37,19 @@ const VERTICALS: VerticalItem[] = [
     title: 'Retail',
     tagline: 'Visibility That Creates Opportunity.',
     icon: Store,
-    levels: 'Ground & 1st Floor',
-    levelBadge: 'LEVEL 0 – 1',
+    levels: 'Ground, 1st & 2nd Floor',
+    levelBadge: 'LEVEL 0 – 2',
     color: '#c9a84c',
     accentBorder: 'border-[#c9a84c]/50',
     bgGlow: 'from-[#c9a84c]/20 to-transparent',
     imageUrl: '/images/retail-1.jpg',
     description:
-      'Designed for brands that aspire to stand out, the retail spaces at ROCK ONE SQUARE combine a prominent commercial presence with the potential to attract attention and footfall. With a 30-metre-wide arterial road in front, retail takes centre stage in a destination designed around visibility and engagement.',
+      'Designed for brands that aspire to stand out, the retail spaces at ROCK ONE SQUARE combine a prominent commercial presence with the potential to attract attention and footfall. With a 250 Feet Road Frontage in front, retail takes centre stage in a destination designed around visibility and engagement.',
     highlights: [
-      'Key Highlight: 30-metre-wide arterial road frontage.',
+      'Key Highlight: 250 Feet Road Frontage.',
       'Prominent double-height atrium visibility',
       'High footfall pedestrian plaza',
-      'Direct arterial road access with dedicated parking',
+      'Direct road access with dedicated parking',
     ],
     stackPosition: 'Street & Galleria Base',
   },
@@ -58,8 +58,8 @@ const VERTICALS: VerticalItem[] = [
     title: 'Entertainment',
     tagline: 'Make Every Moment an Experience.',
     icon: Gamepad2,
-    levels: '2nd & 3rd Floor',
-    levelBadge: 'LEVEL 2 – 3',
+    levels: '3rd Floor',
+    levelBadge: 'LEVEL 3',
     color: '#c084fc',
     accentBorder: 'border-purple-400/50',
     bgGlow: 'from-purple-500/20 to-transparent',
@@ -294,18 +294,11 @@ export function CommercialOfferings() {
               <div className="bg-gradient-to-b from-[#0a0f1e] to-[#04070d] p-5 rounded-xl border border-[#c9a84c]/20 shadow-inner">
                 <div className="text-xs font-mono uppercase tracking-widest text-[#c9a84c] mb-4 flex items-center justify-between pb-3 border-b border-white/10">
                   <span>Building Stacking Plan</span>
-                  <span className="text-white/40">11 Levels Total</span>
+                  <span className="text-white/40">10 Levels Total</span>
                 </div>
 
               {/* Stack items */}
               <div className="space-y-2">
-                {/* 10F Executive Facilities */}
-                <div className="p-2.5 rounded-lg border border-white/5 bg-white/[0.02] flex items-center justify-between text-xs text-white/50">
-                  <span className="font-mono text-[11px]">10F</span>
-                  <span className="font-medium text-white/70">Executive Suites & Management</span>
-                  <span className="text-[10px] text-white/40">Facilities</span>
-                </div>
-
                 {/* 5F-9F Studios */}
                 <div
                   className={`p-3 rounded-lg border transition-all flex items-center justify-between text-xs ${
@@ -315,7 +308,7 @@ export function CommercialOfferings() {
                   }`}
                 >
                   <span className="font-mono text-[11px] text-[#e4c870]">5F &ndash; 9F</span>
-                  <span>Studio Apartments (7F Complete Milestone)</span>
+                  <span>Studio Apartments</span>
                   <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-mono">
                     Living
                   </span>
@@ -330,13 +323,13 @@ export function CommercialOfferings() {
                   }`}
                 >
                   <span className="font-mono text-[11px] text-blue-400">4F</span>
-                  <span>Modern Offices & Suites</span>
+                  <span>Modern Offices</span>
                   <span className="text-[10px] px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-300 font-mono">
                     Work
                   </span>
                 </div>
 
-                {/* 2F-3F Entertainment */}
+                {/* 3F Entertainment */}
                 <div
                   className={`p-3 rounded-lg border transition-all flex items-center justify-between text-xs ${
                     current.id === 'entertainment'
@@ -344,14 +337,14 @@ export function CommercialOfferings() {
                       : 'border-white/5 bg-white/[0.02] text-white/60'
                   }`}
                 >
-                  <span className="font-mono text-[11px] text-purple-400">2F &ndash; 3F</span>
-                  <span>Entertainment & Gaming Hub</span>
+                  <span className="font-mono text-[11px] text-purple-400">3F</span>
+                  <span>Entertainment Floor (Gaming Zone &amp; Recreation)</span>
                   <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-mono">
                     Leisure
                   </span>
                 </div>
 
-                {/* 0F-1F Retail */}
+                {/* GF-2F Retail */}
                 <div
                   className={`p-3 rounded-lg border transition-all flex items-center justify-between text-xs ${
                     current.id === 'retail'
@@ -359,8 +352,8 @@ export function CommercialOfferings() {
                       : 'border-white/5 bg-white/[0.02] text-white/60'
                   }`}
                 >
-                  <span className="font-mono text-[11px] text-[#c9a84c]">GF &ndash; 1F</span>
-                  <span>Flagship Retail & 30m Frontage</span>
+                  <span className="font-mono text-[11px] text-[#c9a84c]">GF &ndash; 2F</span>
+                  <span>Retail Shops &amp; 250 Feet Road Frontage</span>
                   <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 font-mono">
                     Retail
                   </span>
@@ -368,7 +361,7 @@ export function CommercialOfferings() {
               </div>
 
               <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-white/40">
-                <span>Construction: 7 Floors Complete</span>
+                <span>10-Floor Mixed-Use Campus</span>
                 <span className="text-[#c9a84c]">Possession Soon</span>
               </div>
             </div>

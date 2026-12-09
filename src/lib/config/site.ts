@@ -13,9 +13,9 @@ export const SITE_CONFIG = {
   developerName: 'Senflore Hospitality LLP',
 
   // Official Project Milestone
-  milestone: '7 FLOORS COMPLETE | POSSESSION SOON',
-  completedFloors: 7,
-  totalFloors: 11,
+  milestone: 'POSSESSION SOON',
+  completedFloors: 0,
+  totalFloors: 10,
 
   // Four Main Verticals
   verticals: [
@@ -39,14 +39,14 @@ export const SITE_CONFIG = {
 
   // Official Location & Directions
   location: {
-    address: 'Meerut Road, Raj Nagar Extension',
+    address: 'Raj Nagar Extension',
     city: 'Ghaziabad',
     state: 'Uttar Pradesh',
     country: 'India',
     pincode: '201003',
-    roadFrontage: '30 Metres Arterial Frontage',
-    landParcel: '~1 Acre',
-    mapsUrl: 'https://share.google/CG0Amb2c0gFphTZIf',
+    roadFrontage: '250 Feet Road Frontage',
+    landParcel: '~2 Lakh Sq. Ft.',
+    mapsUrl: 'https://www.google.com/maps?rlz=1C1ONGR_enIN1038IN1038&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg8MgYIAhBFGDwyBggDEEUYPNIBBzY1NGowajeoAgCwAgA&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KadyCv2Y8Qw5Me5eRwohxbRO&daddr=Rock+One+Sqaure,+1001,+Ghaziabad,+Uttar+Pradesh+201003',
     coordinates: {
       latitude: 28.6765,
       longitude: 77.4369,

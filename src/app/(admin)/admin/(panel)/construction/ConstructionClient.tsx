@@ -243,7 +243,7 @@ export function ConstructionFormClient({ id, initialUpdate }: ConstructionFormPr
       <form onSubmit={handleSubmit} className="space-y-6 bg-white/5 rounded-lg border border-white/10 p-6">
         <div>
           <label className={labelClass}>Title *</label>
-          <input name="title" value={form.title} onChange={handleChange} required placeholder="e.g. 7 Floors Complete" className={inputClass} />
+          <input name="title" value={form.title} onChange={handleChange} required placeholder="e.g. Superstructure Milestone" className={inputClass} />
         </div>
         <div>
           <label className={labelClass}>Description</label>

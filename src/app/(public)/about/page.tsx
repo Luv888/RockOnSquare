@@ -24,7 +24,7 @@ export default function AboutPage() {
           Rock One Square
         </h1>
         <p className="text-white/70 max-w-2xl mx-auto text-base md:text-lg">
-          A landmark mixed-use commercial destination spread across approximately one acre in Raj Nagar Extension, Ghaziabad.
+          A landmark mixed-use commercial destination spread across ~2 Lakh Sq. Ft. in Raj Nagar Extension, Ghaziabad.
         </p>
       </div>
 
